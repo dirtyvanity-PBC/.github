@@ -32,6 +32,7 @@ Only pull requests that the upstream maintainers merged, newest first.
 <!-- merged-prs:start -->
 | Pull request | What it fixes |
 |---|---|
+| [myPyllant #173](https://github.com/signalkraft/myPyllant/pull/173) | Send holiday and cooling dates in UTC |
 | [SqlServerDsc #2501](https://github.com/dsccommunity/SqlServerDsc/pull/2501) | SqlSetup detects Replication when its state reads 2 |
 | [myPyllant #172](https://github.com/signalkraft/myPyllant/pull/172) | Unknown Vaillant system types no longer crash loading |
 | [SqlServerDsc #2499](https://github.com/dsccommunity/SqlServerDsc/pull/2499) | SqlSetup skips Analysis Services when not wanted |
