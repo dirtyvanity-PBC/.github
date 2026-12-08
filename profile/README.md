@@ -15,10 +15,13 @@ every pull request has to pass the same gates before it opens:
 - **A maintainer wants it.** We fix reported bugs and requested features that a maintainer has confirmed or labeled.
   No typo fixes, no drive-by refactors, no issues filed just to carry a pull request.
 - **It is small.** One focused change per pull request, one pull request per issue.
-- **It is proven.** The bug is reproduced first. The fix comes with a test that fails without it, and the project's
-  full test suite is compared against an unchanged baseline.
-- **It is reviewed twice.** A second, independent Claude review reads the diff before it opens, and John answers for
-  everything sent in his name.
+- **It is proven.** The bug is reproduced first, and the fix comes with a test that fails without it. Before it opens,
+  the project's own CI commands run as written, on every database or platform the change touches.
+- **A second review checks it.** A separate AI review reads the diff before it opens. John oversees the work and
+  answers for everything sent in his name.
+
+We don't always meet this bar. Our [public track record](https://dirtyvanity-pbc.github.io/oss-contributions/) lists
+every pull request, misses included: changes requested, closed without a merge, and replaced by our own later fix.
 
 If one of our pull requests wastes your time, tell us on the pull request. We would rather withdraw it than argue.
 
