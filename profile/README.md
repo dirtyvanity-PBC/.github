@@ -29,6 +29,7 @@ Only pull requests that the upstream maintainers merged, newest first.
 <!-- merged-prs:start -->
 | Pull request | What it fixes |
 |---|---|
+| [dbt-sqlserver #940](https://github.com/dbt-msft/dbt-sqlserver/pull/940) | Give hard_deletes new_record markers a unique dbt_scd_id |
 | [pylint #11936](https://github.com/pylint-dev/pylint/pull/11936) | Speed up the spelling checker |
 | [dbatools #10910](https://github.com/dataplat/dbatools/pull/10910) | Removes agent jobs with Unicode names safely |
 | [dbatools #10913](https://github.com/dataplat/dbatools/pull/10913) | Finds similar tables with Unicode names |
