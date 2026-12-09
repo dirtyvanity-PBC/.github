@@ -1,17 +1,17 @@
 # dirtyvanity PBC
 
-dirtyvanity is John's ([@dirtyvanity](https://github.com/dirtyvanity)) public benefit corporation. Most of what we
-build is private: software for John's own home and devices. The public part is fixes we contribute to open-source
+dirtyvanity ([@dirtyvanity](https://github.com/dirtyvanity)) is a public benefit corporation. Most of what we
+build is private: software for our own home and devices. The public part is fixes we contribute to open-source
 projects we don't own.
 
 **What we've merged:** the list, with what each fix changed for users, is on
-[John's profile](https://github.com/dirtyvanity). Every pull request, misses included, is on our
+[the @dirtyvanity profile](https://github.com/dirtyvanity). Every pull request, misses included, is on our
 [public track record](https://dirtyvanity-pbc.github.io/oss-contributions/).
 
 ## How the work is made
 
-These contributions are built with Claude agents (Anthropic's Claude), working under John's direction and submitted
-from his account. We say so because maintainers should know what they are reviewing. Every pull request has to pass
+These contributions are built with Claude agents (Anthropic's Claude), working under the account owner's direction and
+submitted from the @dirtyvanity account. We say so because maintainers should know what they are reviewing. Every pull request has to pass
 the same gates before it opens:
 
 - **The project allows it.** We follow each project's contributing rules and AI policy, and stay away from projects
@@ -20,8 +20,8 @@ the same gates before it opens:
   drive-by refactors, no issues filed just to carry a pull request.
 - **It is small and proven.** One focused change, reproduced first, with a test that fails without the fix and the
   project's own CI commands run as written.
-- **A second review checks it.** A separate AI review reads the diff before it opens. John oversees the work and
-  answers for everything sent in his name.
+- **A second review checks it.** A separate AI review reads the diff before it opens. The account owner oversees the work and
+  answers for everything sent from it.
 
 If one of our pull requests wastes your time, tell us on the pull request. We would rather withdraw it than argue.
 
