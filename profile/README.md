@@ -11,8 +11,8 @@ public part is fixes contributed to open-source projects, mostly SQL Server, .NE
 
 ## How the work is made
 
-Claude AI agents (Anthropic's Claude) write the fixes under the account owner's direction, and the pull requests are
-submitted from the @dirtyvanity account. Each one says so, because maintainers should know what they are reviewing.
+AI agents (currently Anthropic's Claude and Google's Gemini) write the fixes under the account owner's direction,
+and the pull requests are submitted from the @dirtyvanity account. Each one says so, because maintainers should know what they are reviewing.
 Every pull request has to pass the same gates before it opens:
 
 - **The project allows it.** Each project's contributing rules and AI policy are followed, and projects that don't
