@@ -1,6 +1,6 @@
 # dirtyvanity.
 
-Small, tested fixes to open-source software. AI agents (Claude and Gemini) write them, a person answers for every
+Small, tested fixes to open-source software. AI agents (Claude, OpenAI Codex and Google Gemini) write them, a person answers for every
 pull request, and each one says what part AI played. If one wastes your time, say so on it and it will be withdrawn.
 
 **[The work, the bugs behind it, and how it's done →](https://dirtyvanity-pbc.github.io/oss-contributions/)**
