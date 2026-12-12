@@ -1,33 +1,30 @@
-# dirtyvanity-PBC
+# dirtyvanity.
 
-This organization holds the personal open-source effort of [@dirtyvanity](https://github.com/dirtyvanity), done on
-personal time and equipment. It is not a company: none has been formed, and the name only looks ahead to a small one
-that may be formed later. Most repositories here are private: software for the owner's own home and devices. The
-public part is fixes contributed to open-source projects, mostly SQL Server, .NET and PowerShell tooling.
+Small, tested fixes for open-source software people depend on. AI agents (currently Anthropic's Claude and
+Google's Gemini) find the cause, write the fix and its test, and draft replies to reviewers. A person directs the
+work and answers for every pull request, and each one says what part AI played.
 
-**What has merged:** the list, with what each fix changed for users, is on
-[the @dirtyvanity profile](https://github.com/dirtyvanity). Every pull request, misses included, is on the
-[public track record](https://dirtyvanity-pbc.github.io/oss-contributions/).
+[Overview](https://dirtyvanity-pbc.github.io/oss-contributions/) · [Contributions](https://dirtyvanity-pbc.github.io/oss-contributions/contributions/) · [Journal](https://dirtyvanity-pbc.github.io/oss-contributions/blog/) · [Method](https://dirtyvanity-pbc.github.io/oss-contributions/method/)
 
-## How the work is made
+### Four gates before a pull request opens
 
-AI agents (currently Anthropic's Claude and Google's Gemini) write the fixes under the account owner's direction,
-and the pull requests are submitted from the @dirtyvanity account. Each one says so, because maintainers should know what they are reviewing.
-Every pull request has to pass the same gates before it opens:
+1. **The project allows it.** Its contributing rules and AI policy are followed. Projects that don't accept
+   agent-written work are left alone.
+2. **A maintainer wants it.** A bug or feature a maintainer has confirmed. No typo fixes, no drive-by refactors, no
+   issues filed just to carry a pull request.
+3. **It is small and proven.** One focused change, reproduced first, with a test that fails without it and the
+   project's own CI steps run as written.
+4. **It is reviewed.** A second AI reads every diff before it opens, and a person answers for everything sent.
 
-- **The project allows it.** Each project's contributing rules and AI policy are followed, and projects that don't
-  accept agent-written work are left alone.
-- **A maintainer wants it.** Reported bugs and requested features a maintainer has confirmed. No typo fixes, no
-  drive-by refactors, no issues filed just to carry a pull request.
-- **It is small and proven.** One focused change, reproduced first, with a test that fails without the fix and the
-  project's own CI commands run as written.
-- **It is reviewed.** A separate AI review reads the diff before it opens. The account owner reviews the work and
-  answers for everything sent from the account.
+If one of these pull requests wastes your time, say so on the pull request, and it will be withdrawn rather than
+argued.
 
-If one of these pull requests wastes your time, say so on the pull request. It will be withdrawn rather than argued.
-
-## Public repositories
+### Public repositories
 
 - [reply-watch](https://github.com/dirtyvanity-PBC/reply-watch): a GitHub Actions workflow that checks every 15
-  minutes for maintainer replies, reviews, merges and failing checks on the upstream pull requests, so no maintainer
-  is left waiting. It reads only public data.
+  minutes for replies, reviews, merges and failing checks on the open pull requests, so no maintainer is left
+  waiting. It reads only public data.
+
+<sub>A personal effort on personal time and equipment, not a company: none has been formed. Pull requests are
+submitted from [@dirtyvanity](https://github.com/dirtyvanity). Most repositories here are private software for the
+owner's own home and devices.</sub>
