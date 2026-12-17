@@ -1,7 +1,8 @@
 # dirtyvanity.
 
-Small, tested fixes to open-source software. AI agents (Claude and OpenAI Codex) write them, a person answers for every
-pull request, and each one says what part AI played. If one wastes your time, say so on it and it will be withdrawn.
+Fixes and features for open-source projects, written by AI agents (Claude and OpenAI Codex), and every pull request
+says so. Each one starts from an issue the maintainers want solved, is tested before it's sent, and is kept easy to review. Misses stay on the record, next to the merges. If one wastes your time, say so on it and it
+will be withdrawn.
 
 **[The work, the bugs behind it, and how it's done →](https://dirtyvanity-pbc.github.io/oss-contributions/)**
 
